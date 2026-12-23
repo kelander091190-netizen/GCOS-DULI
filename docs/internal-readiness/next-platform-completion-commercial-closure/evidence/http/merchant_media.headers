@@ -1,0 +1,15 @@
+HTTP/1.1 401 Unauthorized
+X-Powered-By: Express
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Referrer-Policy: no-referrer
+X-Permitted-Cross-Domain-Policies: none
+x-request-id: 07121952-1200-4489-a5c8-6f106c183ac6
+x-idempotency-key: b851b0e0-e674-4088-90ac-2ca1f62a4c4d
+Content-Type: application/json; charset=utf-8
+Content-Length: 160
+ETag: W/"a0-pkqNDOD7wdwhv/QKkdf7jU0S/44"
+Date: Thu, 17 Dec 2026 12:25:14 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+

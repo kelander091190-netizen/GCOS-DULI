@@ -1,0 +1,15 @@
+HTTP/1.1 201 Created
+X-Powered-By: Express
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Referrer-Policy: no-referrer
+X-Permitted-Cross-Domain-Policies: none
+x-request-id: b0a9db50-6568-4e9d-b321-6ba142fc1d95
+x-idempotency-key: f7473310-3ca6-4b61-9c3c-fad2c37c54f9
+Content-Type: application/json; charset=utf-8
+Content-Length: 558
+ETag: W/"22e-bg7XXiHrOof5cnt2BNyMA8MLKQc"
+Date: Thu, 17 Dec 2026 12:25:16 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+

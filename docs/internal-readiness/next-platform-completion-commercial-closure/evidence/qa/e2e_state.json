@@ -1,0 +1,17 @@
+{
+  "orderNo": "GC-20261217-5645B410",
+  "slug": "commerce-e2e-mxrj0gfs",
+  "productId": "01MA1Z2AVA5XG3MWTRFFVQHY0E",
+  "productName": "Commerce E2E digital mxrj0gfs",
+  "download_url_probe": {
+    "status": 201,
+    "envelope": true,
+    "host9000": true,
+    "hasSignature": true,
+    "hasExpires": true,
+    "hasVersionId": true,
+    "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "filename": "e2e.txt",
+    "expires_in": 900
+  }
+}
