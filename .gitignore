@@ -36,3 +36,6 @@ infrastructure/docker/data/
 
 # Isolated verification build output (never committed)
 .next_verify/
+
+# Studio local PostgreSQL cluster (private)
+/.var/

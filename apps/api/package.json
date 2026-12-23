@@ -8,7 +8,9 @@
     "build": "nest build",
     "typecheck": "tsc --noEmit -p tsconfig.json",
     "lint": "eslint \"src/**/*.ts\"",
-    "test": "vitest run"
+    "test": "vitest run",
+    "studio:admin": "node dist/studio/admin.js",
+    "test:studio": "vitest run src/studio src/auth/crypto.test.ts src/website/block-registry.test.ts src/media/distribution.logic.test.ts src/media/mock-channel.adapter.test.ts src/providers/mock-sandbox.adapter.test.ts src/providers/provider-error-mapping.test.ts src/providers/capability-declaration.test.ts"
   },
   "dependencies": {
     "@aws-sdk/client-s3": "^3.1175.0",
@@ -27,7 +29,10 @@
     "ioredis": "^5.4.1",
     "pg": "^8.23.1",
     "reflect-metadata": "^0.2.2",
-    "rxjs": "^7.8.1"
+    "rxjs": "^7.8.1",
+    "express": "^4.21.2",
+    "express-rate-limit": "^8.2.0",
+    "zod": "^3.25.0"
   },
   "devDependencies": {
     "@gcos/scan-core": "workspace:*",

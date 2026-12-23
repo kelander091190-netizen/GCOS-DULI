@@ -279,7 +279,7 @@ function checkBlock(block: BlockNode, depth: number, path: string, issues: Block
   }
 
   const required = new Set(schema.requiredBindings ?? []);
-  if (required.size > 0) {
+  if (required.size > 0 || block.type === 'product_card') {
     for (const key of Object.keys(props)) {
       if (FORBIDDEN_PRICE_KEY_RE.test(key)) {
         issues.push({

@@ -17,7 +17,19 @@
     "verify:baseline": "node scripts/verify-baseline.mjs",
     "verify:migration-ledger": "node scripts/verify-migration-ledger.mjs",
     "verify:migration-ledger:test": "node scripts/verify-migration-ledger.test.mjs",
-    "health": "node scripts/health-check.mjs"
+    "health": "node scripts/health-check.mjs",
+    "dev": "pnpm build:studio-api && node scripts/studio.mjs dev",
+    "start": "node scripts/studio.mjs start",
+    "build:studio-api": "pnpm build:packages && pnpm --filter @gcos/api build",
+    "build:studio": "pnpm build:studio-api && pnpm --filter @gcos/studio build",
+    "test:studio": "pnpm build:packages && pnpm --filter @gcos/api test:studio && pnpm --filter @gcos/studio test",
+    "test:api": "node tests/studio-api.cjs",
+    "test:flows": "node tests/studio-flows.cjs",
+    "studio:admin": "node scripts/studio.mjs admin",
+    "db:local": "node scripts/studio-db.mjs",
+    "db:stop": "node scripts/studio-db.mjs stop",
+    "start:local": "pnpm db:local && pnpm start",
+    "test:stack": "node tests/studio-stack.mjs"
   },
   "devDependencies": {
     "playwright-core": "^1.65.2",
